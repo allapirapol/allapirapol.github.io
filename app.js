@@ -708,7 +708,7 @@ function notFoundView() {
 
 function privacyView() {
   return `<main class="shell page">${breadcrumb('ความเป็นส่วนตัว')}${pageHeading('ความเป็นส่วนตัว', 'ข้อมูลและรายละเอียดด้านล่างเป็นตัวอย่างสำหรับต้นแบบหน้าร้าน', 'PRIVACY')}
-    <section class="panel"><h2>การใช้งานเว็บไซต์</h2><p>บัญชีผู้ใช้ ข้อมูลสินค้า และข้อมูลบัญชีสินค้าจัดเก็บใน Supabase การซื้อสินค้าหักเครดิตจากกระเป๋าเงิน ส่วนการเติมเครดิตยังตรวจสอบผ่านทีมงาน</p><div class="info-list"><div class="info-item">${icon('check')}การตั้งค่าธีมและตะกร้าจะถูกเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น</div><div class="info-item">${icon('check')}ข้อมูลบัญชีสินค้าจะแสดงเฉพาะเจ้าของคำสั่งซื้อที่ชำระแล้ว</div><div class="info-item">${icon('check')}ข้อมูลบัญชีสินค้าอยู่ภายใต้ Row Level Security และไม่เปิดให้อ่านผ่านรายการสินค้าสาธารณะ</div></div></section>
+    <section class="panel"><h2>การใช้งานเว็บไซต์</h2><p>บัญชีผู้ใช้ ข้อมูลสินค้า และข้อมูลบัญชีสินค้าจัดเก็บใน Supabase การซื้อสินค้าหักเครดิตจากกระเป๋าเงิน ส่วนการเติมเครดิตยังตรวจสอบผ่านทีมงาน</p><ul class="privacy-info-list"><li class="privacy-info-item">${icon('check')}<span>การตั้งค่าธีมและตะกร้าจะถูกเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น</span></li><li class="privacy-info-item">${icon('check')}<span>ข้อมูลบัญชีสินค้าจะแสดงเฉพาะเจ้าของคำสั่งซื้อที่ชำระแล้ว</span></li><li class="privacy-info-item">${icon('check')}<span>ข้อมูลบัญชีสินค้าอยู่ภายใต้ Row Level Security และไม่เปิดให้อ่านผ่านรายการสินค้าสาธารณะ</span></li></ul></section>
   </main>`;
 }
 

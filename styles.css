@@ -691,6 +691,9 @@ main { min-height: 0; }
 .panel { padding: 23px; }
 .panel h2 { margin: 0 0 8px; font-size: 17px; }
 .panel > p { margin: 0 0 20px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.privacy-info-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.privacy-info-item { display: flex; align-items: flex-start; gap: 10px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.privacy-info-item > svg { flex: 0 0 16px; width: 16px; height: 16px; margin-top: 1px; color: var(--green); }
 .site-footer { padding: 26px 0 34px; border-top: 1px solid var(--line); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted); font-size: 10px; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
